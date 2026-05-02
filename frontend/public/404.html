@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrackEase - Redirecting...</title>
+    <script>
+        // Single Page Apps for GitHub Pages / Static Servers
+        // This script checks to see if a redirect is needed
+        // and redirects the user to the index.html page
+        // with the correct path
+        (function(l) {
+            if (l.search[1] === '/') {
+                var decoded = l.search.slice(1).split('&').map(function(s) { 
+                    return s.replace(/~and~/g, '&')
+                }).join('?');
+                window.history.replaceState(null, null,
+                    l.pathname.slice(0, -1) + decoded + l.hash
+                );
+            }
+        }(window.location))
+    </script>
+</head>
+<body>
+    <div style="display: flex; justify-content: center; align-items: center; height: 100vh; font-family: Arial, sans-serif;">
+        <div style="text-align: center;">
+            <h1>Redirecting...</h1>
+            <p>If you are not redirected automatically, <a href="/">click here</a></p>
+        </div>
+    </div>
+    <script>
+        // Redirect to index.html
+        window.location.href = '/';
+    </script>
+</body>
+</html> 
